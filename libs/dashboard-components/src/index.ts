@@ -1,1 +1,1 @@
-export * from './lib/dashboard-components/dashboard-components';
+export * from './lib/button/button-component';
