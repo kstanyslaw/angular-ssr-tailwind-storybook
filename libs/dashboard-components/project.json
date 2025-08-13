@@ -22,7 +22,11 @@
         "port": 4400,
         "configDir": "libs/dashboard-components/.storybook",
         "browserTarget": "dashboard-components:build-storybook",
-        "compodoc": false
+        "compodoc": false,
+        "styles": ["styles/styles.scss"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["styles"]
+        }
       },
       "configurations": {
         "ci": {
@@ -37,7 +41,11 @@
         "outputDir": "dist/storybook/dashboard-components",
         "configDir": "libs/dashboard-components/.storybook",
         "browserTarget": "dashboard-components:build-storybook",
-        "compodoc": false
+        "compodoc": false,
+        "styles": ["styles/styles.scss"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["styles"]
+        }
       },
       "configurations": {
         "ci": {
@@ -57,7 +65,11 @@
       "options": {
         "buildTarget": "dashboard-components:build-storybook",
         "staticFilePath": "dist/storybook/dashboard-components",
-        "spa": true
+        "spa": true,
+        "styles": ["styles/styles.scss"],
+        "stylePreprocessorOptions": {
+          "includePaths": ["styles"]
+        }
       },
       "configurations": {
         "ci": {

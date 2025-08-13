@@ -21,7 +21,7 @@
             "input": "apps/dashboard/public"
           }
         ],
-        "styles": ["apps/dashboard/src/styles.scss"],
+        "styles": ["styles/styles.scss"],
         "server": "apps/dashboard/src/main.server.ts",
         "ssr": {
           "entry": "apps/dashboard/src/server.ts"
